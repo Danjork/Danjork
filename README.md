@@ -92,6 +92,25 @@ reliable software solutions that solve real business problems.
 
 ---
 
+---
+
+## GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Danjork&show_icons=true&theme=transparent&title_color=22d3ee&text_color=94a3b8&icon_color=22d3ee&border_color=164e63&bg_color=0d1117&hide_rank=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danjork&layout=compact&title_color=22d3ee&text_color=94a3b8&border_color=164e63&bg_color=0d1117&langs_count=8" />
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Danjork&bg_color=0d1117&color=94a3b8&line=22d3ee&point=ffffff&area=true&hide_border=true" />
+</p>
+
+---
+
+
+
 ## Connect With Me
 
 - Portfolio: [jaraujo.dev](https://jaraujo.dev)
