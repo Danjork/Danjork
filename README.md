@@ -94,18 +94,32 @@ reliable software solutions that solve real business problems.
 
 ---
 
-## GitHub Analytics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Danjork&show_icons=true&theme=transparent&title_color=22d3ee&text_color=94a3b8&icon_color=22d3ee&border_color=164e63&bg_color=0d1117&hide_rank=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danjork&layout=compact&title_color=22d3ee&text_color=94a3b8&border_color=164e63&bg_color=0d1117&langs_count=8" />
-</p>
+---
 
-## Contribution Activity
+## Engineering Practices
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Danjork&bg_color=0d1117&color=94a3b8&line=22d3ee&point=ffffff&area=true&hide_border=true" />
-</p>
+| Area | Technical Focus |
+| :--- | :--- |
+| Software Architecture | Clean Architecture, SOLID, Design Patterns |
+| API Development | REST, JSON, Swagger, OpenAPI |
+| Software Quality | Unit Testing, Integration Testing |
+| DevOps & Deployment | Docker, GitHub Actions, CI/CD |
+| Database Engineering | SQL, Data Modeling, Persistence |
+| Systems Integration | ERP, Automation, Enterprise Solutions |
+
+---
+
+## Current Objectives
+
+- Build production-oriented backend applications.
+- Develop secure and maintainable REST APIs.
+- Improve automated testing and code quality.
+- Implement CI/CD and containerized deployments.
+- Solve real business problems through software.
+
+---
+
 
 ---
 
