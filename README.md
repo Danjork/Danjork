@@ -1,9 +1,11 @@
 
-<h1 align="center">Jorge Luis Araujo</h1>
 
-<h3 align="center">
-Backend Developer | IT Infrastructure & Automation
-</h3>
+<p align="center">
+  <img src="./banner.png" 
+       alt="Jorge Luis Araujo - Backend & Systems Integration" 
+       width="100%" />
+</p>
+
 
 <p align="center">
   <a href="https://jaraujo.dev">
